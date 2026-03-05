@@ -1,0 +1,389 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:13.56,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:13.64,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.08,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.64,0:00:24.76,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.32,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.64,0:01:31.68,Default,,0,0,0,,Mr. Boss! Wake up, Mr. Boss!
+Dialogue: 0,0:01:31.76,0:01:34.88,Default,,0,0,0,,Our spaceship will be arriving today!
+Dialogue: 0,0:01:35.40,0:01:36.48,Default,,0,0,0,,Yes, that's right!
+Dialogue: 0,0:01:37.80,0:01:40.40,Default,,0,0,0,,There's an attempted robbery\Nin progress at the bank!
+Dialogue: 0,0:01:40.48,0:01:42.48,Default,,0,0,0,,-Listen here!\N-The three of us are robbers!
+Dialogue: 0,0:01:42.56,0:01:44.84,Default,,0,0,0,,They have taken hostages!
+Dialogue: 0,0:01:47.12,0:01:48.76,Default,,0,0,0,,Where's the toilet?
+Dialogue: 0,0:01:48.84,0:01:51.92,Default,,0,0,0,,No!
+Dialogue: 0,0:01:53.08,0:01:54.12,Default,,0,0,0,,Thank you, BoBoiBoy.
+Dialogue: 0,0:01:54.20,0:01:55.52,Default,,0,0,0,,Well done, BoBoiBoy!
+Dialogue: 0,0:01:59.28,0:02:02.20,Default,,0,0,0,,THE FIVE SLY SCAMMERS
+Dialogue: 0,0:02:06.72,0:02:08.80,Default,,0,0,0,,Look! Our spaceship has arrived!
+Dialogue: 0,0:02:10.96,0:02:12.12,Default,,0,0,0,,Your spaceship?
+Dialogue: 0,0:02:12.20,0:02:14.68,Default,,0,0,0,,Yes! That's why we were looking for you!
+Dialogue: 0,0:02:14.76,0:02:18.32,Default,,0,0,0,,To tell you that we have managed\Nto get our spaceship back!
+Dialogue: 0,0:02:18.40,0:02:19.44,Default,,0,0,0,,How?
+Dialogue: 0,0:02:21.16,0:02:24.28,Default,,0,0,0,,We tricked the trickster, Bago Go!
+Dialogue: 0,0:02:24.36,0:02:28.04,Default,,0,0,0,,Yes! He fell for it\Nand returned our spaceship!
+Dialogue: 0,0:02:29.48,0:02:31.40,Default,,0,0,0,,It's not nice to trick people!
+Dialogue: 0,0:02:31.48,0:02:33.72,Default,,0,0,0,,Why not?
+Dialogue: 0,0:02:33.80,0:02:36.64,Default,,0,0,0,,He tricked us first.\NWhy can't we trick him back?
+Dialogue: 0,0:02:37.68,0:02:41.00,Default,,0,0,0,,Two wrongs don't make a right!\NYou're the good guys now!
+Dialogue: 0,0:02:41.96,0:02:45.04,Default,,0,0,0,,We are good, but still cheeky.
+Dialogue: 0,0:02:49.44,0:02:50.56,Default,,0,0,0,,That's awesome!
+Dialogue: 0,0:02:50.64,0:02:52.48,Default,,0,0,0,,You can take me for a ride later.
+Dialogue: 0,0:02:52.56,0:02:54.20,Default,,0,0,0,,Yes, of course--
+Dialogue: 0,0:03:00.80,0:03:04.08,Default,,0,0,0,,Oh no! What are those?
+Dialogue: 0,0:03:04.16,0:03:07.60,Default,,0,0,0,,Why are there five more spaceships?
+Dialogue: 0,0:03:08.40,0:03:11.56,Default,,0,0,0,,Maybe this is a promotion by Bago Go?\NBuy one, get five free?
+Dialogue: 0,0:03:11.64,0:03:13.08,Default,,0,0,0,,I don't think so.
+Dialogue: 0,0:03:13.16,0:03:15.00,Default,,0,0,0,,Is Bago Go out of his mind?
+Dialogue: 0,0:03:18.68,0:03:21.12,Default,,0,0,0,,What creature is that?
+Dialogue: 0,0:03:21.20,0:03:23.84,Default,,0,0,0,,Is it a friend or foe?
+Dialogue: 0,0:03:23.92,0:03:25.28,Default,,0,0,0,,Let's wait and see together.
+Dialogue: 0,0:03:26.80,0:03:28.88,Default,,0,0,0,,Sir! Run away, sir!
+Dialogue: 0,0:03:28.96,0:03:31.16,Default,,0,0,0,,Run, far away, sir! Run!
+Dialogue: 0,0:03:32.12,0:03:34.28,Default,,0,0,0,,That's Bago Go!
+Dialogue: 0,0:03:34.36,0:03:35.96,Default,,0,0,0,,Why do we need to run?
+Dialogue: 0,0:03:36.04,0:03:38.32,Default,,0,0,0,,All my brothers are here right now!
+Dialogue: 0,0:03:38.40,0:03:40.60,Default,,0,0,0,,They are seeking revenge!
+Dialogue: 0,0:03:40.68,0:03:42.56,Default,,0,0,0,,What revenge?
+Dialogue: 0,0:03:42.64,0:03:44.96,Default,,0,0,0,,Don't pretend that you don't know!
+Dialogue: 0,0:03:45.04,0:03:47.24,Default,,0,0,0,,The ultimate revenge, sir!
+Dialogue: 0,0:03:47.32,0:03:48.56,Default,,0,0,0,,You tricked us, right?
+Dialogue: 0,0:03:49.48,0:03:51.96,Default,,0,0,0,,Oh no! What have you done, Mr. Boss?
+Dialogue: 0,0:03:52.04,0:03:55.36,Default,,0,0,0,,Me? It was you who tricked them!\NNow you are blaming me?
+Dialogue: 0,0:03:56.24,0:03:58.12,Default,,0,0,0,,I did it for you.
+Dialogue: 0,0:03:58.20,0:04:00.40,Default,,0,0,0,,So, you're the one who tricked them!
+Dialogue: 0,0:04:00.48,0:04:02.72,Default,,0,0,0,,What kind of logic is this?
+Dialogue: 0,0:04:02.80,0:04:06.88,Default,,0,0,0,,Sir, for your information,\Nour family has never been tricked before.
+Dialogue: 0,0:04:08.00,0:04:09.52,Default,,0,0,0,,You should apologize, Mr. Boss.
+Dialogue: 0,0:04:09.60,0:04:12.44,Default,,0,0,0,,Looks like they are discussing something.
+Dialogue: 0,0:04:12.52,0:04:16.60,Default,,0,0,0,,You are the first creature\Nthat managed to trick us.
+Dialogue: 0,0:04:16.68,0:04:18.16,Default,,0,0,0,,You tricked us first!
+Dialogue: 0,0:04:18.24,0:04:22.28,Default,,0,0,0,,Gosh, don't mention tales\Nfrom our secondary school days.
+Dialogue: 0,0:04:22.36,0:04:25.04,Default,,0,0,0,,We were never in the same school!
+Dialogue: 0,0:04:25.80,0:04:28.88,Default,,0,0,0,,Look. Look at this classmate.
+Dialogue: 0,0:04:30.48,0:04:35.24,Default,,0,0,0,,It seems the problem started\Nwhen they were in secondary school.
+Dialogue: 0,0:04:35.32,0:04:38.40,Default,,0,0,0,,Wait a minute.\NDidn't Ejo Jo buy this spaceship?
+Dialogue: 0,0:04:38.48,0:04:40.60,Default,,0,0,0,,That's right. This is all your fault.
+Dialogue: 0,0:04:41.24,0:04:42.12,Default,,0,0,0,,My fault?
+Dialogue: 0,0:04:42.20,0:04:43.36,Default,,0,0,0,,Yes, of course.
+Dialogue: 0,0:04:43.44,0:04:46.96,Default,,0,0,0,,Why did you beat up Ejo Jo\Nuntil he had to be hospitalized?
+Dialogue: 0,0:04:47.04,0:04:48.84,Default,,0,0,0,,All his bones were broken.
+Dialogue: 0,0:04:48.92,0:04:50.32,Default,,0,0,0,,His nose was flattened.
+Dialogue: 0,0:04:50.40,0:04:52.40,Default,,0,0,0,,His veins were all damaged!
+Dialogue: 0,0:04:52.48,0:04:55.20,Default,,0,0,0,,What does that have to do\Nwith the spaceship?
+Dialogue: 0,0:04:55.28,0:04:57.88,Default,,0,0,0,,You still don't get it?\NYou think hospitals are cheap?
+Dialogue: 0,0:04:57.96,0:04:59.52,Default,,0,0,0,,{\i1}The bills were expensive!{\i0}
+Dialogue: 0,0:04:59.60,0:05:03.00,Default,,0,0,0,,He couldn't afford to pay,\Nso he had to sell this spaceship.
+Dialogue: 0,0:05:03.84,0:05:05.24,Default,,0,0,0,,Poor Ejo Jo.
+Dialogue: 0,0:05:05.32,0:05:07.68,Default,,0,0,0,,That's right, miss.
+Dialogue: 0,0:05:07.76,0:05:11.28,Default,,0,0,0,,My heart broke\Nwhen I saw him in the hospital ward.
+Dialogue: 0,0:05:11.36,0:05:12.64,Default,,0,0,0,,His leg was like this.
+Dialogue: 0,0:05:13.24,0:05:14.60,Default,,0,0,0,,{\i1}Poor Ejo Jo.{\i0}
+Dialogue: 0,0:05:14.68,0:05:17.92,Default,,0,0,0,,Ejo Jo's luck went from bad to worse.
+Dialogue: 0,0:05:18.00,0:05:22.12,Default,,0,0,0,,Not only did he get beaten up, but\Nhis hospital bills were ridiculously high!
+Dialogue: 0,0:05:22.20,0:05:25.08,Default,,0,0,0,,-That hospital is really heartless!\N-Which hospital?
+Dialogue: 0,0:05:25.16,0:05:26.64,Default,,0,0,0,,My hospital.
+Dialogue: 0,0:05:27.68,0:05:28.96,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:05:29.04,0:05:32.00,Default,,0,0,0,,{\an8}I came here to ask all of you to run away.
+Dialogue: 0,0:05:32.08,0:05:34.76,Default,,0,0,0,,{\an8}I did not come to promote my hospital.
+Dialogue: 0,0:05:34.84,0:05:37.76,Default,,0,0,0,,My brothers are extremely angry right now.
+Dialogue: 0,0:05:37.84,0:05:39.68,Default,,0,0,0,,Aren't you angry too?
+Dialogue: 0,0:05:39.76,0:05:41.56,Default,,0,0,0,,Of course I am.
+Dialogue: 0,0:05:41.64,0:05:45.16,Default,,0,0,0,,My family was tricked.\NCan't you see the anger on my face?
+Dialogue: 0,0:05:47.36,0:05:49.88,Default,,0,0,0,,Oh my goodness! He seems to be angry!
+Dialogue: 0,0:05:49.96,0:05:52.24,Default,,0,0,0,,Then why would you ask us to run away?
+Dialogue: 0,0:05:52.32,0:05:56.92,Default,,0,0,0,,Although I am angry, business comes first.
+Dialogue: 0,0:05:57.52,0:05:58.72,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:05:58.80,0:06:03.96,Default,,0,0,0,,That's what you get\Nwhen you don't pay attention in school.
+Dialogue: 0,0:06:04.04,0:06:07.04,Default,,0,0,0,,-You lack understanding.\N-Yes. He plays around too much.
+Dialogue: 0,0:06:07.12,0:06:10.08,Default,,0,0,0,,That's enough. Let me explain to you.
+Dialogue: 0,0:06:10.16,0:06:11.36,Default,,0,0,0,,Look here.
+Dialogue: 0,0:06:11.44,0:06:13.92,Default,,0,0,0,,This represents all of you.
+Dialogue: 0,0:06:14.00,0:06:17.32,Default,,0,0,0,,All of you are my potential customers.
+Dialogue: 0,0:06:17.40,0:06:20.48,Default,,0,0,0,,Customers are my source of income.\NI make a profit off you.
+Dialogue: 0,0:06:20.56,0:06:21.72,Default,,0,0,0,,Yes, that's right.
+Dialogue: 0,0:06:21.80,0:06:26.72,Default,,0,0,0,,Suddenly, my brothers come\Nand shoot all of you to death.
+Dialogue: 0,0:06:27.56,0:06:30.84,Default,,0,0,0,,So, my source of income will be gone.
+Dialogue: 0,0:06:30.92,0:06:33.20,Default,,0,0,0,,I will lose my income.\NHow will I make money?
+Dialogue: 0,0:06:34.16,0:06:35.00,Default,,0,0,0,,That's smart.
+Dialogue: 0,0:06:35.08,0:06:37.32,Default,,0,0,0,,That's why all of you must run, hurry!
+Dialogue: 0,0:06:40.40,0:06:41.56,Default,,0,0,0,,Run away?
+Dialogue: 0,0:06:41.64,0:06:43.48,Default,,0,0,0,,Why would you tell them to run away?
+Dialogue: 0,0:06:45.48,0:06:46.80,Default,,0,0,0,,I didn't say that!
+Dialogue: 0,0:06:46.88,0:06:49.52,Default,,0,0,0,,I didn't say "run, hurry," I said "curry."
+Dialogue: 0,0:06:49.60,0:06:52.28,Default,,0,0,0,,Four more green creatures just appeared.
+Dialogue: 0,0:06:52.36,0:06:54.60,Default,,0,0,0,,What do they want?
+Dialogue: 0,0:06:55.84,0:06:57.16,Default,,0,0,0,,Those are the tricksters!
+Dialogue: 0,0:06:59.52,0:07:01.16,Default,,0,0,0,,I am an honest robot.
+Dialogue: 0,0:07:01.24,0:07:03.00,Default,,0,0,0,,My boss is the one who tricked you.
+Dialogue: 0,0:07:03.08,0:07:05.52,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:07:05.60,0:07:07.48,Default,,0,0,0,,Do you know who we are?
+Dialogue: 0,0:07:07.56,0:07:09.72,Default,,0,0,0,,You do look familiar.
+Dialogue: 0,0:07:11.44,0:07:14.48,Default,,0,0,0,,We were in the same class, right?\NTeacher Senin's class.
+Dialogue: 0,0:07:14.56,0:07:16.40,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:07:16.48,0:07:19.88,Default,,0,0,0,,{\an8}We are the Five Sly Scammers!
+Dialogue: 0,0:07:20.96,0:07:26.00,Default,,0,0,0,,No doubt about it. Earth will be attacked!
+Dialogue: 0,0:07:26.08,0:07:29.04,Default,,0,0,0,,Brothers, introduce yourselves.
+Dialogue: 0,0:07:30.00,0:07:31.40,Default,,0,0,0,,I am Bago Go.
+Dialogue: 0,0:07:31.48,0:07:34.08,Default,,0,0,0,,The best illegal weapons dealer.
+Dialogue: 0,0:07:34.16,0:07:35.88,Default,,0,0,0,,But you already know me, right?
+Dialogue: 0,0:07:35.96,0:07:37.08,Default,,0,0,0,,Yes, we do.
+Dialogue: 0,0:07:37.16,0:07:42.52,Default,,0,0,0,,I am Wak Baga Ga,\Nthe world-famous fake witch doctor.
+Dialogue: 0,0:07:42.60,0:07:46.48,Default,,0,0,0,,Why do you look unwell?
+Dialogue: 0,0:07:46.56,0:07:50.32,Default,,0,0,0,,Someone has put you under\Na black magic spell.
+Dialogue: 0,0:07:50.40,0:07:52.04,Default,,0,0,0,,Who would do that to me?
+Dialogue: 0,0:07:52.12,0:07:56.88,Default,,0,0,0,,Someone who is very close to you.
+Dialogue: 0,0:07:56.96,0:08:00.60,Default,,0,0,0,,It was definitely done\Nby your best friend.
+Dialogue: 0,0:08:00.68,0:08:02.48,Default,,0,0,0,,How dare you, BoBoiBoy!
+Dialogue: 0,0:08:02.56,0:08:03.44,Default,,0,0,0,,It wasn't me!
+Dialogue: 0,0:08:03.52,0:08:04.68,Default,,0,0,0,,How could you?
+Dialogue: 0,0:08:04.76,0:08:07.84,Default,,0,0,0,,You did this\Njust because I am more handsome!
+Dialogue: 0,0:08:07.92,0:08:09.80,Default,,0,0,0,,He is lying to you!
+Dialogue: 0,0:08:13.00,0:08:15.12,Default,,0,0,0,,You are so easily tricked.
+Dialogue: 0,0:08:15.20,0:08:16.56,Default,,0,0,0,,So weak.
+Dialogue: 0,0:08:17.80,0:08:21.96,Default,,0,0,0,,I am Bagi Gi,\Nthe Internet syndicate scammer.
+Dialogue: 0,0:08:22.04,0:08:24.64,Default,,0,0,0,,Wow! Sir, you won!
+Dialogue: 0,0:08:24.72,0:08:26.72,Default,,0,0,0,,I can't even believe it myself.
+Dialogue: 0,0:08:26.80,0:08:28.12,Default,,0,0,0,,What did I win?
+Dialogue: 0,0:08:29.48,0:08:31.52,Default,,0,0,0,,You won a spaceship!
+Dialogue: 0,0:08:31.60,0:08:35.20,Default,,0,0,0,,At the www.konfemmenangspaceship.com.my.
+Dialogue: 0,0:08:35.28,0:08:37.24,Default,,0,0,0,,Ooh! What type of spaceship?
+Dialogue: 0,0:08:37.32,0:08:40.48,Default,,0,0,0,,{\an8}A red sports spaceship, sir!
+Dialogue: 0,0:08:40.56,0:08:42.72,Default,,0,0,0,,So gorgeous!
+Dialogue: 0,0:08:43.68,0:08:46.92,Default,,0,0,0,,This is my childhood dream!
+Dialogue: 0,0:08:49.16,0:08:50.96,Default,,0,0,0,,Terms and conditions apply.
+Dialogue: 0,0:08:51.04,0:08:54.48,Default,,0,0,0,,I don't care what they are,\Nas long as BoBoiBoy can't ride it.
+Dialogue: 0,0:08:54.56,0:08:56.84,Default,,0,0,0,,-Why not?\N-You used black magic on me.
+Dialogue: 0,0:08:57.92,0:09:00.04,Default,,0,0,0,,How can I get the spaceship?
+Dialogue: 0,0:09:00.88,0:09:02.24,Default,,0,0,0,,That's easy.
+Dialogue: 0,0:09:02.32,0:09:04.36,Default,,0,0,0,,{\an8}Just key in your bank password here.
+Dialogue: 0,0:09:04.44,0:09:06.80,Default,,0,0,0,,{\an8}Then sign this digital form.
+Dialogue: 0,0:09:06.88,0:09:09.72,Default,,0,0,0,,You're so easily tricked!
+Dialogue: 0,0:09:09.80,0:09:12.60,Default,,0,0,0,,Give that pen back!\NI am about to get a sports spaceship!
+Dialogue: 0,0:09:12.68,0:09:15.00,Default,,0,0,0,,You don't even have a license.
+Dialogue: 0,0:09:16.72,0:09:18.60,Default,,0,0,0,,Kids.
+Dialogue: 0,0:09:20.40,0:09:21.60,Default,,0,0,0,,Bagu Gu, your turn.
+Dialogue: 0,0:09:21.68,0:09:24.24,Default,,0,0,0,,My name is Bagu Gu.
+Dialogue: 0,0:09:24.76,0:09:26.04,Default,,0,0,0,,The love guru.
+Dialogue: 0,0:09:30.72,0:09:32.00,Default,,0,0,0,,That does not work.
+Dialogue: 0,0:09:32.08,0:09:33.60,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:09:34.28,0:09:35.76,Default,,0,0,0,,What about that?
+Dialogue: 0,0:09:42.00,0:09:44.80,Default,,0,0,0,,The love of my life, Bagu Gu!
+Dialogue: 0,0:09:49.80,0:09:51.96,Default,,0,0,0,,His aura is too great!
+Dialogue: 0,0:09:52.96,0:09:54.40,Default,,0,0,0,,Of course.
+Dialogue: 0,0:09:54.48,0:09:56.72,Default,,0,0,0,,Mustache!
+Dialogue: 0,0:09:57.80,0:09:59.24,Default,,0,0,0,,Oh my goodness, Grandma!
+Dialogue: 0,0:09:59.32,0:10:01.20,Default,,0,0,0,,I am more handsome!
+Dialogue: 0,0:10:03.24,0:10:05.36,Default,,0,0,0,,There you have it. Baga Ga,
+Dialogue: 0,0:10:05.44,0:10:06.80,Default,,0,0,0,,Bagi Gi, Bago Go,
+Dialogue: 0,0:10:06.88,0:10:08.80,Default,,0,0,0,,Bagu Gu and myself.
+Dialogue: 0,0:10:08.88,0:10:11.00,Default,,0,0,0,,Oh, I know! Bage Ge!
+Dialogue: 0,0:10:13.16,0:10:15.28,Default,,0,0,0,,My name is Tom!
+Dialogue: 0,0:10:16.60,0:10:18.28,Default,,0,0,0,,Oh goodness!
+Dialogue: 0,0:10:18.36,0:10:20.20,Default,,0,0,0,,Why is your name Tom?
+Dialogue: 0,0:10:20.28,0:10:22.44,Default,,0,0,0,,How would I know? My mother named me.
+Dialogue: 0,0:10:23.04,0:10:24.88,Default,,0,0,0,,Oh. What type of scammer are you?
+Dialogue: 0,0:10:24.96,0:10:26.96,Default,,0,0,0,,I am--
+Dialogue: 0,0:10:27.04,0:10:31.56,Default,,0,0,0,,I am a
+Dialogue: 0,0:10:31.64,0:10:34.36,Default,,0,0,0,,name scammer!
+Dialogue: 0,0:10:35.16,0:10:37.04,Default,,0,0,0,,Mr. Boss, is his name really Tom?
+Dialogue: 0,0:10:37.12,0:10:38.60,Default,,0,0,0,,That's enough!
+Dialogue: 0,0:10:38.68,0:10:42.44,Default,,0,0,0,,You'll pay the price for tricking us!
+Dialogue: 0,0:10:42.52,0:10:45.48,Default,,0,0,0,,We will destroy all of you
+Dialogue: 0,0:10:45.56,0:10:48.32,Default,,0,0,0,,and suck Earth dry of its riches!
+Dialogue: 0,0:10:49.72,0:10:51.20,Default,,0,0,0,,Oh my goodness!
+Dialogue: 0,0:10:51.28,0:10:54.32,Default,,0,0,0,,His laughter is so cruel and evil.
+Dialogue: 0,0:10:54.40,0:10:57.00,Default,,0,0,0,,This time, Earth is definitely doomed!
+Dialogue: 0,0:10:57.08,0:10:59.76,Default,,0,0,0,,How is BoBoiBoy going to save us?
+Dialogue: 0,0:10:59.84,0:11:01.88,Default,,0,0,0,,It's okay! I know what to do!
+Dialogue: 0,0:11:02.72,0:11:04.16,Default,,0,0,0,,Let's teach him a lesson.
+Dialogue: 0,0:11:04.24,0:11:05.84,Default,,0,0,0,,You guys are going to get it!
+Dialogue: 0,0:11:05.92,0:11:07.92,Default,,0,0,0,,BoBoiBoy is going to beat you up!
+Dialogue: 0,0:11:08.00,0:11:08.96,Default,,0,0,0,,Go ahead!
+Dialogue: 0,0:11:09.04,0:11:10.80,Default,,0,0,0,,Be prepared…
+Dialogue: 0,0:11:14.08,0:11:15.68,Default,,0,0,0,,to
+Dialogue: 0,0:11:15.76,0:11:17.60,Default,,0,0,0,,take back this spaceship!
+Dialogue: 0,0:11:20.88,0:11:23.28,Default,,0,0,0,,No way! That's my spaceship!
+Dialogue: 0,0:11:24.04,0:11:27.32,Default,,0,0,0,,But if you don't give it back,\Nwe will all be attacked!
+Dialogue: 0,0:11:27.40,0:11:29.44,Default,,0,0,0,,Then we will fight back!
+Dialogue: 0,0:11:29.52,0:11:31.84,Default,,0,0,0,,Fight!
+Dialogue: 0,0:11:31.92,0:11:33.72,Default,,0,0,0,,You just want to fight!
+Dialogue: 0,0:11:34.40,0:11:37.44,Default,,0,0,0,,Please say yes.\NLet's try to settle this peacefully.
+Dialogue: 0,0:11:39.08,0:11:42.60,Default,,0,0,0,,Are you really returning the spaceship?
+Dialogue: 0,0:11:46.08,0:11:47.68,Default,,0,0,0,,Just give it back, Adu Du.
+Dialogue: 0,0:11:49.72,0:11:52.24,Default,,0,0,0,,Fine! You can have it back!
+Dialogue: 0,0:11:53.56,0:11:54.92,Default,,0,0,0,,That was awesome, Adu Du!
+Dialogue: 0,0:11:55.00,0:11:56.04,Default,,0,0,0,,Bother.
+Dialogue: 0,0:11:57.76,0:12:00.32,Default,,0,0,0,,Smart! A very wise decision!
+Dialogue: 0,0:12:00.40,0:12:02.16,Default,,0,0,0,,No reason for us to fight.
+Dialogue: 0,0:12:02.24,0:12:05.80,Default,,0,0,0,,Don't let a little spaceship\Nruin our relationship!
+Dialogue: 0,0:12:07.60,0:12:10.20,Default,,0,0,0,,I gladly accept your spaceship back,
+Dialogue: 0,0:12:10.28,0:12:13.16,Default,,0,0,0,,but you need to apologize to all of us!
+Dialogue: 0,0:12:14.28,0:12:15.52,Default,,0,0,0,,I will not!
+Dialogue: 0,0:12:15.60,0:12:18.48,Default,,0,0,0,,You tricked me first!\NWhy do I have to apologize?
+Dialogue: 0,0:12:18.56,0:12:20.28,Default,,0,0,0,,It's unfair!
+Dialogue: 0,0:12:20.36,0:12:22.56,Default,,0,0,0,,Fight!
+Dialogue: 0,0:12:22.64,0:12:24.72,Default,,0,0,0,,If you don't apologize,
+Dialogue: 0,0:12:24.80,0:12:27.24,Default,,0,0,0,,we will attack all of you!
+Dialogue: 0,0:12:27.32,0:12:29.76,Default,,0,0,0,,Attack!
+Dialogue: 0,0:12:31.40,0:12:33.00,Default,,0,0,0,,Just say sorry, Adu Du!
+Dialogue: 0,0:12:33.08,0:12:35.44,Default,,0,0,0,,But I did not start it!
+Dialogue: 0,0:12:35.52,0:12:37.64,Default,,0,0,0,,Apologizing is not about who started it.
+Dialogue: 0,0:12:37.72,0:12:39.64,Default,,0,0,0,,We want to solve this peacefully!
+Dialogue: 0,0:12:40.44,0:12:41.56,Default,,0,0,0,,What are you going to do?
+Dialogue: 0,0:12:41.64,0:12:42.76,Default,,0,0,0,,Never!
+Dialogue: 0,0:12:42.84,0:12:45.08,Default,,0,0,0,,Not in a million years!\NI will never apologize!
+Dialogue: 0,0:12:45.84,0:12:48.16,Default,,0,0,0,,Yay! That's awesome, Mr. Boss!
+Dialogue: 0,0:12:48.24,0:12:50.64,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:12:51.36,0:12:54.52,Default,,0,0,0,,If that is what you want,
+Dialogue: 0,0:12:54.60,0:12:56.16,Default,,0,0,0,,here, take back your spaceship!
+Dialogue: 0,0:12:57.12,0:12:58.32,Default,,0,0,0,,Be prepared!
+Dialogue: 0,0:13:08.88,0:13:10.40,Default,,0,0,0,,Five Sly Scammers!
+Dialogue: 0,0:13:10.48,0:13:13.56,Default,,0,0,0,,-Attack!\N-Attack!
+Dialogue: 0,0:13:14.64,0:13:17.20,Default,,0,0,0,,Attack!
+Dialogue: 0,0:13:17.76,0:13:20.48,Default,,0,0,0,,Wait, I take that back!\NPlease, don't attack!
+Dialogue: 0,0:13:36.20,0:13:37.44,Default,,0,0,0,,Run for cover, everyone!
+Dialogue: 0,0:13:39.76,0:13:42.04,Default,,0,0,0,,Where will you hide?
+Dialogue: 0,0:13:42.12,0:13:46.92,Default,,0,0,0,,Two or three cats running around,\Nthis is now a battleground!
+Dialogue: 0,0:13:49.96,0:13:51.76,Default,,0,0,0,,What do we do now?
+Dialogue: 0,0:13:55.04,0:13:56.60,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:14:04.16,0:14:05.56,Default,,0,0,0,,Is that the best you can do?
+Dialogue: 0,0:14:06.08,0:14:07.64,Default,,0,0,0,,Keep on attacking!
+Dialogue: 0,0:14:11.00,0:14:13.52,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:14:21.72,0:14:23.08,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:14:26.76,0:14:28.92,Default,,0,0,0,,Wind Cocoon!
+Dialogue: 0,0:14:30.44,0:14:33.32,Default,,0,0,0,,Here! Over here! Quickly!
+Dialogue: 0,0:14:33.40,0:14:35.64,Default,,0,0,0,,With me right now is a grandma!
+Dialogue: 0,0:14:35.72,0:14:39.64,Default,,0,0,0,,Hi there, Grandma! How does it feel\Nto be attacked by aliens?
+Dialogue: 0,0:14:40.32,0:14:42.64,Default,,0,0,0,,I feel great.
+Dialogue: 0,0:14:42.72,0:14:44.84,Default,,0,0,0,,I haven't run like this in ages!
+Dialogue: 0,0:14:47.08,0:14:50.68,Default,,0,0,0,,It seems like the alien attack\Nhas benefits too.
+Dialogue: 0,0:14:54.68,0:14:55.84,Default,,0,0,0,,Shadow Attack!
+Dialogue: 0,0:15:07.52,0:15:10.00,Default,,0,0,0,,Probe! Go and save that little boy!
+Dialogue: 0,0:15:19.36,0:15:20.96,Default,,0,0,0,,Good! Well done!
+Dialogue: 0,0:15:21.04,0:15:22.52,Default,,0,0,0,,Don't worry, little boy!
+Dialogue: 0,0:15:22.60,0:15:24.28,Default,,0,0,0,,I'm here to save you!
+Dialogue: 0,0:15:28.64,0:15:29.84,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:15:34.32,0:15:37.16,Default,,0,0,0,,Ouch. My head is spinning.
+Dialogue: 0,0:15:37.24,0:15:38.48,Default,,0,0,0,,My son!
+Dialogue: 0,0:15:42.08,0:15:45.08,Default,,0,0,0,,Sorry, Mr. Boss! I didn't see you there.
+Dialogue: 0,0:15:45.16,0:15:47.40,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:15:48.00,0:15:49.52,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:15:50.32,0:15:51.16,Default,,0,0,0,,I'm okay!
+Dialogue: 0,0:15:53.88,0:15:56.88,Default,,0,0,0,,Looks like the civilians\Nare safely evacuated,
+Dialogue: 0,0:15:56.96,0:16:00.28,Default,,0,0,0,,but the aliens are still attacking us!
+Dialogue: 0,0:16:00.88,0:16:03.60,Default,,0,0,0,,We need to distract them!
+Dialogue: 0,0:16:04.88,0:16:06.84,Default,,0,0,0,,But how are we going to do that?
+Dialogue: 0,0:16:06.92,0:16:08.00,Default,,0,0,0,,Use that.
+Dialogue: 0,0:16:10.40,0:16:12.20,Default,,0,0,0,,Okay, now I get it!
+Dialogue: 0,0:16:14.84,0:16:17.04,Default,,0,0,0,,Feel the consequences!
+Dialogue: 0,0:16:17.12,0:16:20.00,Default,,0,0,0,,Run, everyone! Run!
+Dialogue: 0,0:16:20.08,0:16:22.56,Default,,0,0,0,,Hurry, Adu Du!\NYou need to pilot this spaceship.
+Dialogue: 0,0:16:22.64,0:16:24.56,Default,,0,0,0,,Take this battle somewhere else!
+Dialogue: 0,0:16:25.32,0:16:28.16,Default,,0,0,0,,Ouch! I can't be the pilot.
+Dialogue: 0,0:16:28.24,0:16:30.20,Default,,0,0,0,,What do we do now?
+Dialogue: 0,0:16:30.28,0:16:31.48,Default,,0,0,0,,Probe! You be the pilot!
+Dialogue: 0,0:16:32.44,0:16:34.44,Default,,0,0,0,,I haven't renewed my license!
+Dialogue: 0,0:16:34.52,0:16:36.68,Default,,0,0,0,,Just admit you don't know how to do it.
+Dialogue: 0,0:16:38.08,0:16:39.76,Default,,0,0,0,,It's okay. I will do it.
+Dialogue: 0,0:16:43.68,0:16:44.84,Default,,0,0,0,,You're awesome, Gopal!
+Dialogue: 0,0:16:44.92,0:16:46.36,Default,,0,0,0,,Of course!
+Dialogue: 0,0:17:02.56,0:17:03.96,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:17:05.72,0:17:07.08,Default,,0,0,0,,This is not awesome.
+Dialogue: 0,0:17:08.56,0:17:12.40,Default,,0,0,0,,Oh no! They have taken that spaceship!
+Dialogue: 0,0:17:12.48,0:17:14.92,Default,,0,0,0,,What? Go after them now!
+Dialogue: 0,0:17:15.60,0:17:17.44,Default,,0,0,0,,Oh no! They're onto us!
+Dialogue: 0,0:17:17.52,0:17:20.52,Default,,0,0,0,,What do we do now?\NBoBoiBoy, you be the pilot!
+Dialogue: 0,0:17:21.20,0:17:22.36,Default,,0,0,0,,I don't know how to!
+Dialogue: 0,0:17:22.44,0:17:23.68,Default,,0,0,0,,Hurry, BoBoiBoy!
+Dialogue: 0,0:17:26.00,0:17:27.48,Default,,0,0,0,,Hurry, BoBoiBoy! Hurry!
+Dialogue: 0,0:17:30.12,0:17:33.44,Default,,0,0,0,,Please stop the attack. I am still single!
+Dialogue: 0,0:17:36.48,0:17:38.76,Default,,0,0,0,,We are doomed!
+Dialogue: 0,0:17:48.28,0:17:49.76,Default,,0,0,0,,Go after them now!
+Dialogue: 0,0:17:55.92,0:17:57.72,Default,,0,0,0,,Who is flying this spaceship?
+Dialogue: 0,0:17:57.80,0:18:00.24,Default,,0,0,0,,-Increase the power!\N-Okay, got it!
+Dialogue: 0,0:18:00.32,0:18:03.60,Default,,0,0,0,,This is the stabilizer, the air pressure\Ncontrol, energy indicator,
+Dialogue: 0,0:18:03.68,0:18:06.60,Default,,0,0,0,,emergency landing gear,\Nand the altitude and coordinate panel.
+Dialogue: 0,0:18:07.80,0:18:08.96,Default,,0,0,0,,That's awesome!
+Dialogue: 0,0:18:09.04,0:18:10.12,Default,,0,0,0,,Incredible!
+Dialogue: 0,0:18:15.24,0:18:17.12,Default,,0,0,0,,Full power. Let's speed up!
+Dialogue: 0,0:18:17.20,0:18:19.08,Default,,0,0,0,,Everyone, hold tight!
+Dialogue: 0,0:18:25.80,0:18:28.96,Default,,0,0,0,,What should I hold onto?
+Dialogue: 0,0:18:31.44,0:18:32.60,Default,,0,0,0,,My arm!
+Dialogue: 0,0:18:32.68,0:18:33.88,Default,,0,0,0,,Ready!
+Dialogue: 0,0:18:42.80,0:18:44.72,Default,,0,0,0,,You think you can get away that easily?
+Dialogue: 0,0:18:44.80,0:18:46.68,Default,,0,0,0,,Go into hyper-speed mode!
+Dialogue: 0,0:18:46.76,0:18:47.80,Default,,0,0,0,,-Roger!\N-Roger!
+Dialogue: 0,0:18:47.88,0:18:48.92,Default,,0,0,0,,-Roger!\N-Roger!
+Dialogue: 0,0:18:53.00,0:18:54.80,Default,,0,0,0,,Oh no! They're getting closer!
+Dialogue: 0,0:18:56.44,0:18:58.76,Default,,0,0,0,,Their spaceships are a lot faster!
+Dialogue: 0,0:18:59.56,0:19:02.52,Default,,0,0,0,,That spaceship of yours is an antique!
+Dialogue: 0,0:19:02.60,0:19:06.20,Default,,0,0,0,,You think you can get away from us?
+Dialogue: 0,0:19:06.28,0:19:09.56,Default,,0,0,0,,Fire the Kebabooooooo Laser Missiles!
+Dialogue: 0,0:19:09.64,0:19:10.68,Default,,0,0,0,,-Roger!\N-Roger!
+Dialogue: 0,0:19:10.76,0:19:11.80,Default,,0,0,0,,-Roger!\N-Roger!
+Dialogue: 0,0:19:11.88,0:19:14.64,Default,,0,0,0,,Firing Kebabooooooo Laser Missiles!
+Dialogue: 0,0:19:26.88,0:19:30.28,Default,,0,0,0,,Yaya, initiate the flares now.
+Dialogue: 0,0:19:30.36,0:19:31.44,Default,,0,0,0,,Got it!
+Dialogue: 0,0:19:36.12,0:19:38.08,Default,,0,0,0,,My chicken coop is all done.
+Dialogue: 0,0:19:42.12,0:19:45.28,Default,,0,0,0,,Oh no. I'm going to have to rebuild that.
+Dialogue: 0,0:19:45.36,0:19:47.88,Default,,0,0,0,,Let's take this fight\Nsomewhere uninhabited!
+Dialogue: 0,0:19:47.96,0:19:49.56,Default,,0,0,0,,Yes! Let's go to the forest!
+Dialogue: 0,0:19:49.64,0:19:52.76,Default,,0,0,0,,No! There are animals there!\NThe animals will die!
+Dialogue: 0,0:19:53.92,0:19:55.00,Default,,0,0,0,,An open field?
+Dialogue: 0,0:19:56.56,0:19:57.52,Default,,0,0,0,,That really hurts.
+Dialogue: 0,0:19:57.60,0:19:59.64,Default,,0,0,0,,No! There are grasshoppers there.
+Dialogue: 0,0:19:59.72,0:20:01.28,Default,,0,0,0,,-Ocean?\N-Sea creatures!
+Dialogue: 0,0:20:01.36,0:20:03.48,Default,,0,0,0,,-The South Pole?\N-Poor penguins!
+Dialogue: 0,0:20:03.56,0:20:05.40,Default,,0,0,0,,You're making things difficult!
+Dialogue: 0,0:20:07.80,0:20:09.24,Default,,0,0,0,,Where are we supposed to go?
+Dialogue: 0,0:20:10.60,0:20:11.68,Default,,0,0,0,,Okay! I have an idea!
+Dialogue: 0,0:20:18.48,0:20:21.16,Default,,0,0,0,,Oh, I know! We went to a desert, right?
+Dialogue: 0,0:20:21.24,0:20:22.76,Default,,0,0,0,,-No.\N-So, where are we?
+Dialogue: 0,0:20:22.84,0:20:24.36,Default,,0,0,0,,We're now on the Moon!
+Dialogue: 0,0:20:24.44,0:20:26.24,Default,,0,0,0,,-What? The Moon?\N-What? The Moon?
+Dialogue: 0,0:20:27.56,0:20:30.40,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.48,0:20:33.88,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:33.96,0:20:37.08,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.16,0:20:40.76,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:40.84,0:20:43.84,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:43.92,0:20:47.32,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.40,0:20:50.48,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:50.56,0:20:54.16,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.24,0:20:57.56,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:57.64,0:21:02.32,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.40,0:21:07.04,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:07.76,0:21:10.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:10.84,0:21:13.92,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.00,0:21:17.92,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.00,0:21:20.88,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:20.96,0:21:24.12,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.20,0:21:27.56,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:27.64,0:21:30.76,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:30.84,0:21:34.36,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.44,0:21:37.64,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:37.72,0:21:41.32,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.40,0:21:44.36,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.44,0:21:47.76,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:47.84,0:21:51.48,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.56,0:21:54.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:54.84,0:21:58.72,Default,,0,0,0,,{\i1}Hang on tight{\i0}
